@@ -1,0 +1,11 @@
+[
+  ".gitattributes",
+  ".gitignore",
+  "examples/notes/起点.md",
+  "examples/README.md",
+  "LICENSE",
+  "README.md",
+  "release.json",
+  "test.ps1",
+  "validate-obsidian-wikilinks.ps1"
+]
